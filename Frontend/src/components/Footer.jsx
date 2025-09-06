@@ -7,8 +7,8 @@ import footerLogo from "../assets/logo_big.png";
 const COMPANY_INFO = {
   name: "E-Commerce",
   tagline: "Your Style, Our Passion",
-  email: "anandteja38@gmail.com",
-  phone: "+91 7075863028"
+  email: "saisonu@gmail.com",
+  phone: "+91 6302505454"
 };
 
 const SOCIAL_LINKS = [
