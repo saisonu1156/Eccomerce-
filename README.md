@@ -1,4 +1,3 @@
-Cool — I checked out the live link **[https://e-commerce-1-tfzt.onrender.com/](https://e-commerce-1-tfzt.onrender.com/)** and here’s a polished README template for your **E-Commerce (MERN)** project. You can tweak details (features, folder structure, API routes) to match your exact implementation.
 
 ---
 
@@ -94,7 +93,7 @@ ecommerce-app/
 ### 1. Clone
 
 ```bash
-git clone https://github.com/yourusername/your-ecommerce-repo.git
+git clone https://github.com/saisonu1156/Eccomerce-.git
 ```
 
 ### 2. Install dependencies
